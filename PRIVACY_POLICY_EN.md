@@ -2,8 +2,8 @@
 title: Privacy Policy - Kanji Tratti
 description: Privacy Policy for the Kanji Tratti app. This document describes what the app collects and what it stores on your device.
 appName: Kanji Tratti
-version: 1.5
-lastUpdated: 2026-11-27
+version: 1.6
+lastUpdated: 2026-12-03
 lang: en
 updatedLabel: Last updated
 assetDepth: 2
@@ -11,7 +11,7 @@ assetDepth: 2
 
 # Privacy Policy
 
-Last updated: November 27, 2026
+Last updated: December 3, 2026
 
 ## Overview
 
@@ -119,12 +119,15 @@ support (at) netplan.co.jp
 
 Replace (at) with @.
 
+The [feedback form](https://forms.gle/tsHSGiQKBRY1DkRo6) for bug reports and requests uses Google Forms. The form is a web page outside the App. What you send is stored in Google Forms and read by the Developer. We use it only to improve the App and do not share it with third parties. The form does not collect email addresses or other contact details, so we do not reply to it. Please do not write personal information such as your name, address or school.
+
 ---
 
 ## 9. Policy Version History
 
 | Version | Date | Changes |
 |---------|------|---------|
+| 1.6 | 2026-12-03 | Section 8: Added the feedback form (Google Forms) for bug reports and requests, and how messages sent with it are handled |
 | 1.5 | 2026-11-27 | Section 2: Changed practice progress from "for each grade" to "for each set" (sets for the secondary school Jōyō kanji were added). Section 4: Included the "Jōyō Kanji Set" among the in-app purchases |
 | 1.4 | 2026-11-18 | Section 2: Added that practice records are stored on the device, and removed them from Planned Features (2.3). Stated that practice progress and practice records contain no information that identifies the user |
 | 1.3 | 2026-10-30 | Section 6: Added that the URL of the source of the kanji meanings (KANJIDIC2) is also shown. Published the English version |
