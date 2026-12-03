@@ -85,13 +85,15 @@ A. Purchases are processed by the store, so please request a refund from the sto
 
 ## Contact
 
-For questions, bug reports or requests, please email us at:
+For **bug reports and requests**, please use the [feedback form](https://forms.gle/tsHSGiQKBRY1DkRo6), in English or Japanese. It helps if you tell us your device (iPhone, Android, etc.) and the app version (shown in "About this app", the ⓘ button at the top right of the menu). We do not reply to messages sent with the form.
+
+For **questions that need a reply**, or if you cannot open the form, please email us at:
 
 ```
 support (at) netplan.co.jp
 ```
 
-Replace (at) with @. It helps if you tell us your device (iPhone, Android, etc.) and the app version (shown in "About this app", the ⓘ button at the top right of the menu). We can reply in English or Japanese.
+Replace (at) with @. We can reply in English or Japanese.
 
 ---
 
