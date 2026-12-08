@@ -74,7 +74,7 @@ A. Yes. The stroke order data is built into the app. You only need an internet c
 A. No. The app does not save your name or any other personal data, or the lines you draw. It only saves your purchases, your practice progress (which kanji have already appeared) and your practice record (how many times you practiced each kanji, and which strokes you got wrong and how) on your device, and never sends them to the developer. See the [Privacy Policy](../privacy-policy/en/) for details.
 
 **Q. I bought a set, but it is still locked.**  
-A. Check that you are signed in to the store with the account you used to buy it, then tap "Restore purchases". If the sets still do not unlock, please contact us at the address below.
+A. Check that you are signed in to the store with the account you used to buy it, then tap "Restore purchases". If the sets still do not unlock, restart your device and tap "Restore purchases" again. If they still do not unlock, please contact us at the address below.
 
 **Q. I would like a refund.**  
 A. Purchases are processed by the store, so please request a refund from the store.
