@@ -14,6 +14,10 @@ assetDepth: 1
 Kanji Tratti helps you learn the stroke order of Japanese kanji, one stroke at a time. The app has all 2,136 Jōyō kanji: the 1,026 taught in Japanese elementary schools and the 1,110 taught in secondary schools.  
 No account needed. No ads.
 
+[![App Store](../assets/badges/app-store-badge.svg)](https://apps.apple.com/us/app/id6823601530)
+
+[![Google Play](../assets/badges/google-play-badge.svg)](https://play.google.com/store/apps/details?id=jp.netplan.kanjitratti)
+
 ---
 
 ## How to practice
