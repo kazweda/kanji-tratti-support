@@ -14,6 +14,10 @@ assetDepth: 0
 日本語の漢字の書き順を、1 画ずつ練習できるアプリです。小学校で習う 1,026 字と、中学・高校で習う 1,110 字の、常用漢字 2,136 字をすべて収録しています。  
 アカウント登録はいりません。広告もありません。
 
+[![App Store](assets/badges/app-store-badge.svg)](https://apps.apple.com/jp/app/id6823601530)
+
+[![Google Play](assets/badges/google-play-badge.svg)](https://play.google.com/store/apps/details?id=jp.netplan.kanjitratti)
+
 ---
 
 ## 練習のしかた
