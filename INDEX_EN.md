@@ -52,7 +52,7 @@ Open "Practice record" from the button at the top right of the menu. The kanji i
 - **Needs practice**: kanji you got wrong 2 or more times in your last 3 traces
 - **Mastered**: kanji you traced without mistakes 3 times in a row
 
-Tap a kanji to see how many times you practiced it, when you last practiced it, and which strokes you often get wrong.
+Tap a kanji to see its status, your recent traces (✓ and ✗), how many times you practiced it, when you last practiced it, and which strokes you often get wrong.
 
 ---
 
@@ -96,7 +96,7 @@ Purchases cannot be transferred between iPhone/iPad and Android, because the App
 A. Yes. The stroke order data is built into the app. You only need an internet connection to buy or restore the purchase.
 
 **Q. Does the app save my personal data or the lines I draw?**  
-A. No. The app does not save your name or any other personal data, or the lines you draw. It only saves your purchases, your practice progress (which kanji have already appeared) your practice record (how many times you practiced each kanji, which strokes you got wrong and how, and when you last practiced it) and the question order you chose on your device, and never sends them to the developer. See the [Privacy Policy](../privacy-policy/en/) for details.
+A. No. The app does not save your name or any other personal data, or the lines you draw. It only saves your purchases, your practice progress (which kanji have already appeared), your practice record (how many times you practiced each kanji, which strokes you got wrong and how, and when you last practiced it) and the question order you chose on your device, and never sends them to the developer. See the [Privacy Policy](../privacy-policy/en/) for details.
 
 **Q. I bought a set, but it is still locked.**  
 A. Check that you are signed in to the store with the account you used to buy it, then tap "Restore purchases". If the sets still do not unlock, restart your device and tap "Restore purchases" again. If they still do not unlock, please contact us at the address below.
