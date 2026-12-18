@@ -2,8 +2,8 @@
 title: Privacy Policy - Kanji Tratti
 description: Privacy Policy for the Kanji Tratti app. This document describes what the app collects and what it stores on your device.
 appName: Kanji Tratti
-version: 1.6
-lastUpdated: 2026-12-03
+version: 1.7
+lastUpdated: 2026-12-18
 lang: en
 updatedLabel: Last updated
 assetDepth: 2
@@ -11,7 +11,7 @@ assetDepth: 2
 
 # Privacy Policy
 
-Last updated: December 3, 2026
+Last updated: December 18, 2026
 
 ## Overview
 
@@ -43,11 +43,13 @@ The App stores only the following information on your device.
 | Information | Purpose | Where |
 |---|---|---|
 | IDs of purchased items (for example, that the "Elementary Set" has been purchased) | To let you use what you bought even when the store cannot be reached | On your device (the App's private storage) |
-| Practice progress (for each set and practice mode, the order of the kanji that have not appeared yet) | To avoid repeating a kanji until every kanji in the set has appeared | On your device (the App's private storage) |
-| Practice records (for each kanji, how many times it was practiced in "Watch" and "Trace", how many times it was written without mistakes, and which strokes were missed and how: stroke order, start point, direction, or shape) | To show which kanji you have practiced and which need more practice, on the App's "Practice record" screen | On your device (the App's private storage) |
+| Practice progress (for each set, which cycle you are on and the kanji that have not appeared yet in this cycle) | To avoid repeating a kanji until every kanji in the set has appeared, to continue where you left off, and to show your progress on the menu | On your device (the App's private storage) |
+| The question order you chose ("In order", "Shuffle" or "Weak") | To keep the same order the next time you open the App | On your device (the App's private storage) |
+| Practice records (for each kanji, how many times it was practiced in "Watch" and "Trace", how many times it was written without mistakes, which strokes were missed and how (stroke order, start point, direction, or shape), when it was last practiced in "Watch" and in "Trace", and the results of the last 5 times it was traced (when each was finished and how many strokes were missed)) | To show the status of each kanji (practicing, needs practice, mastered) and when you last practiced it, on the App's "Practice record" screen, and to let you practice only the kanji that need practice | On your device (the App's private storage) |
 
 - The App does not send this information to the Developer's servers or to any third party. The Developer cannot see it
-- The practice progress and practice records contain no information that identifies the user, such as a name. The App does not record when you practiced
+- The practice progress and practice records contain no information that identifies the user, such as a name
+- The times you practiced are used only to decide the status of each kanji and to show when you last practiced it
 - Deleting the App deletes this information from your device. Your purchase stays in your store account, so you can restore it after reinstalling the App
 
 ### 2.2 Device Backups
@@ -127,6 +129,7 @@ The [feedback form](https://forms.gle/tsHSGiQKBRY1DkRo6) for bug reports and req
 
 | Version | Date | Changes |
 |---------|------|---------|
+| 1.7 | 2026-12-18 | Section 2: Added to the practice records when each kanji was last practiced and the recent results in "Trace" (from version 1.4.0 of the App). Changed practice progress to one for each set, and added that the chosen question order is stored. Removed "The App does not record when you practiced" and described what the times are used for |
 | 1.6 | 2026-12-03 | Section 8: Added the feedback form (Google Forms) for bug reports and requests, and how messages sent with it are handled |
 | 1.5 | 2026-11-27 | Section 2: Changed practice progress from "for each grade" to "for each set" (sets for the secondary school Jōyō kanji were added). Section 4: Included the "Jōyō Kanji Set" among the in-app purchases |
 | 1.4 | 2026-11-18 | Section 2: Added that practice records are stored on the device, and removed them from Planned Features (2.3). Stated that practice progress and practice records contain no information that identifies the user |
