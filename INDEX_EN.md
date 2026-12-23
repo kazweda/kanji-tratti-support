@@ -37,6 +37,8 @@ On the menu, choose one of three question orders.
 
 With "In order" and "Shuffle", no kanji repeats until you have seen every kanji in the set. Watch and Trace share the same progress. If you stop partway, the next round continues where you left off. The menu shows which cycle you are on and how many kanji you have practiced in it.
 
+To practice a set from the start again, tap "⋯" at the top right of the practice screen and choose "Start over with all kanji". The set's progress goes back to the start, and with "In order" the kanji with the fewest strokes come first again. The cycle number and your practice record stay the same. This is not shown with "Weak".
+
 Each kanji shows its readings in kana and in romaji, its English meanings and its stroke count. The kanji are drawn in Japanese style, whatever language your device uses.
 
 The screens are in English, or in Japanese when your device is set to Japanese.
@@ -76,6 +78,8 @@ The app is free to download.
 
 1. On the menu, tap a locked set
 2. Tap "Buy the Elementary Set" or "Buy the Jōyō Kanji Set" and confirm the purchase on the store's screen
+
+In the practice record, tapping a kanji in a locked set also opens the purchase screen.
 
 ### Restore purchases (new device or reinstall)
 
