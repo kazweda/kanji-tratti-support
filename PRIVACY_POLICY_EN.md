@@ -2,8 +2,8 @@
 title: Privacy Policy - Kanji Tratti
 description: Privacy Policy for the Kanji Tratti app. This document describes what the app collects and what it stores on your device.
 appName: Kanji Tratti
-version: 1.7
-lastUpdated: 2026-12-18
+version: 1.8
+lastUpdated: 2026-12-23
 lang: en
 updatedLabel: Last updated
 assetDepth: 2
@@ -11,7 +11,7 @@ assetDepth: 2
 
 # Privacy Policy
 
-Last updated: December 18, 2026
+Last updated: December 23, 2026
 
 ## Overview
 
@@ -45,22 +45,30 @@ The App stores only the following information on your device.
 | IDs of purchased items (for example, that the "Elementary Set" has been purchased) | To let you use what you bought even when the store cannot be reached | On your device (the App's private storage) |
 | Practice progress (for each set, which cycle you are on and the kanji that have not appeared yet in this cycle) | To avoid repeating a kanji until every kanji in the set has appeared, to continue where you left off, and to show your progress on the menu | On your device (the App's private storage) |
 | The question order you chose ("In order", "Shuffle" or "Weak") | To keep the same order the next time you open the App | On your device (the App's private storage) |
-| Practice records (for each kanji, how many times it was practiced in "Watch" and "Trace", how many times it was written without mistakes, which strokes were missed and how (stroke order, start point, direction, or shape), when it was last practiced in "Watch" and in "Trace", and the results of the last 5 times it was traced (when each was finished and how many strokes were missed)) | To show the status of each kanji (practicing, needs practice, mastered) and when you last practiced it, on the App's "Practice record" screen, and to let you practice only the kanji that need practice | On your device (the App's private storage) |
+| Practice records (for each kanji, how many times it was practiced in "Watch" and "Trace", how many times it was written without mistakes, which strokes were missed and how (stroke order, start point, direction, or shape), when it was last practiced in "Watch" and in "Trace", and the results of the last 5 times it was traced (when each was finished and how many strokes were missed)) | To show the status of each kanji (practicing, needs practice, mastered) and when you last practiced it, on the App's "Practice record" screen, and to let you practice only the kanji that need practice | On your device (the App's private storage). On iOS, also in your own iCloud (2.3) |
+| A device number (a meaningless number made by the App, for example `3f9a0c…`; not an identifier of the operating system or the device) | On iOS, to keep the practice records for each device separately in iCloud and show them added together (2.3) | On your device (the App's private storage). On iOS, also used in the name of the practice records in iCloud |
 
 - The App does not send this information to the Developer's servers or to any third party. The Developer cannot see it
 - The practice progress and practice records contain no information that identifies the user, such as a name
 - The times you practiced are used only to decide the status of each kanji and to show when you last practiced it
-- Deleting the App deletes this information from your device. Your purchase stays in your store account, so you can restore it after reinstalling the App
+- Deleting the App deletes this information from your device. Your purchase stays in your store account, so you can restore it after reinstalling the App. On iOS, if you use iCloud, the practice records stay in iCloud and come back after you reinstall the App (2.3)
 
 ### 2.2 Device Backups
 
 If you use your device's backup feature, such as iCloud Backup (iOS) or Android backup, the information in 2.1 may be included in the backup. Backups are stored by Apple or Google in your own Apple Account or Google Account. The Developer cannot see their contents.
 
-### 2.3 Planned Features
+### 2.3 Syncing Practice Records Through iCloud (iOS)
 
-In a future version, we plan to keep the practice records (2.1) after the App is deleted and reinstalled.
+From version 1.6.0 of the App, on iPhone and iPad, the practice records (2.1) are also stored in your own iCloud. The records come back after you delete and reinstall the App, and are added together across the iPhone and iPad signed in with the same Apple Account.
 
-The records will then be stored only on your device and in your own iCloud (iOS) or Google Account (Android) storage. They will not be sent to the Developer's servers, and the Developer will not be able to see them. When we add this feature, we will update this policy to describe what is stored and where.
+- They are stored in iCloud "key-value storage", a small area for each app. Only the App can read and write it. The records are not sent to the Developer's servers, and the Developer cannot see them
+- Syncing is done by the operating system (iOS and iPadOS), not by the App
+- So that practice on an iPhone and on an iPad does not overwrite each other, the records are kept for each device separately and added together when shown. The App uses the device number it made (2.1) for this
+- If you are not signed in to iCloud or have turned iCloud off, the records are stored only on your device, as before
+- The practice records in iCloud stay after you delete the App, so that they can come back when you reinstall it
+- Purchased item IDs, practice progress and the question order you chose are not stored in iCloud
+
+This sync is not used on Android. The practice records come back with device backups (2.2).
 
 ---
 
@@ -70,7 +78,7 @@ The stroke order data is built into the App, so the App does not communicate ove
 
 The App communicates only with the App Store (iOS) or Google Play (Android) to process and restore in-app purchases. It does not communicate with the Developer's servers.
 
-Device backups (2.2) are made by the operating system, not by the App.
+Device backups (2.2) and the syncing of practice records through iCloud on iOS (2.3) are done by the operating system, not by the App.
 
 ---
 
@@ -129,6 +137,7 @@ The [feedback form](https://forms.gle/tsHSGiQKBRY1DkRo6) for bug reports and req
 
 | Version | Date | Changes |
 |---------|------|---------|
+| 1.8 | 2026-12-23 | Section 2: Added that on iOS the practice records are stored in your own iCloud and synced between devices (2.3, from version 1.6.0 of the App), and the device number used for this. Replaced the planned feature (2.3) with a description of the actual feature. Section 3: Added that syncing through iCloud is done by the operating system |
 | 1.7 | 2026-12-18 | Section 2: Added to the practice records when each kanji was last practiced and the recent results in "Trace" (from version 1.4.0 of the App). Changed practice progress to one for each set, and added that the chosen question order is stored. Removed "The App does not record when you practiced" and described what the times are used for |
 | 1.6 | 2026-12-03 | Section 8: Added the feedback form (Google Forms) for bug reports and requests, and how messages sent with it are handled |
 | 1.5 | 2026-11-27 | Section 2: Changed practice progress from "for each grade" to "for each set" (sets for the secondary school Jōyō kanji were added). Section 4: Included the "Jōyō Kanji Set" among the in-app purchases |
