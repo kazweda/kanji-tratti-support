@@ -92,6 +92,12 @@ If they do not unlock, restore your purchase as follows.
 
 Purchases cannot be transferred between iPhone/iPad and Android, because the App Store and Google Play keep separate purchase records.
 
+### Keep your practice record
+
+On iPhone and iPad, your practice record is also saved in iCloud. If you are signed in to iCloud with the same Apple Account, the record comes back after you reinstall the app, and practice on your iPhone and iPad is added together. It may take a little while to arrive from iCloud. Your practice progress (which cycle you are on and which kanji have appeared) is not carried over and starts from the beginning.
+
+On Android, your practice record comes back with your device backup (Google Account).
+
 ---
 
 ## FAQ
@@ -100,7 +106,7 @@ Purchases cannot be transferred between iPhone/iPad and Android, because the App
 A. Yes. The stroke order data is built into the app. You only need an internet connection to buy or restore the purchase.
 
 **Q. Does the app save my personal data or the lines I draw?**  
-A. No. The app does not save your name or any other personal data, or the lines you draw. It only saves your purchases, your practice progress (which kanji have already appeared), your practice record (how many times you practiced each kanji, which strokes you got wrong and how, and when you last practiced it) and the question order you chose on your device, and never sends them to the developer. See the [Privacy Policy](../privacy-policy/en/) for details.
+A. No. The app does not save your name or any other personal data, or the lines you draw. It only saves your purchases, your practice progress (which kanji have already appeared), your practice record (how many times you practiced each kanji, which strokes you got wrong and how, and when you last practiced it) and the question order you chose on your device. On iPhone and iPad, your practice record is also saved in your own iCloud. None of this is sent to the developer, and the developer cannot see it. See the [Privacy Policy](../privacy-policy/en/) for details.
 
 **Q. I bought a set, but it is still locked.**  
 A. Check that you are signed in to the store with the account you used to buy it, then tap "Restore purchases". If the sets still do not unlock, restart your device and tap "Restore purchases" again. If they still do not unlock, please contact us at the address below.
@@ -124,6 +130,8 @@ support (at) netplan.co.jp
 
 Replace (at) with @. We can reply in English or Japanese.
 
+
+If you like the app, we would be glad if you wrote a review on the store, from "Write a review" in "About this app" (the ⓘ button at the top right of the menu).
 ---
 
 ## Credits
