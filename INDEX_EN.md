@@ -130,8 +130,8 @@ support (at) netplan.co.jp
 
 Replace (at) with @. We can reply in English or Japanese.
 
-
 If you like the app, we would be glad if you wrote a review on the store, from "Write a review" in "About this app" (the ⓘ button at the top right of the menu).
+
 ---
 
 ## Credits
