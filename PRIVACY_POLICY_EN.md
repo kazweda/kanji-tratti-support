@@ -3,7 +3,7 @@ title: Privacy Policy - Kanji Tratti
 description: Privacy Policy for the Kanji Tratti app. This document describes what the app collects and what it stores on your device.
 appName: Kanji Tratti
 version: 1.8
-lastUpdated: 2026-12-23
+lastUpdated: 2027-01-02
 lang: en
 updatedLabel: Last updated
 assetDepth: 2
@@ -11,7 +11,7 @@ assetDepth: 2
 
 # Privacy Policy
 
-Last updated: December 23, 2026
+Last updated: January 2, 2027
 
 ## Overview
 
@@ -137,7 +137,7 @@ The [feedback form](https://forms.gle/tsHSGiQKBRY1DkRo6) for bug reports and req
 
 | Version | Date | Changes |
 |---------|------|---------|
-| 1.8 | 2026-12-23 | Section 2: Added that on iOS the practice records are stored in your own iCloud and synced between devices (2.3, from version 1.6.0 of the App), and the device number used for this. Replaced the planned feature (2.3) with a description of the actual feature. Section 3: Added that syncing through iCloud is done by the operating system |
+| 1.8 | 2027-01-02 | Section 2: Added that on iOS the practice records are stored in your own iCloud and synced between devices (2.3, from version 1.6.0 of the App), and the device number used for this. Replaced the planned feature (2.3) with a description of the actual feature. Section 3: Added that syncing through iCloud is done by the operating system |
 | 1.7 | 2026-12-18 | Section 2: Added to the practice records when each kanji was last practiced and the recent results in "Trace" (from version 1.4.0 of the App). Changed practice progress to one for each set, and added that the chosen question order is stored. Removed "The App does not record when you practiced" and described what the times are used for |
 | 1.6 | 2026-12-03 | Section 8: Added the feedback form (Google Forms) for bug reports and requests, and how messages sent with it are handled |
 | 1.5 | 2026-11-27 | Section 2: Changed practice progress from "for each grade" to "for each set" (sets for the secondary school Jōyō kanji were added). Section 4: Included the "Jōyō Kanji Set" among the in-app purchases |
