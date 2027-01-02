@@ -2,8 +2,8 @@
 title: Privacy Policy - Kanji Tratti
 description: Privacy Policy for the Kanji Tratti app. This document describes what the app collects and what it stores on your device.
 appName: Kanji Tratti
-version: 1.8
-lastUpdated: 2027-01-02
+version: 1.9
+lastUpdated: 2027-01-01
 lang: en
 updatedLabel: Last updated
 assetDepth: 2
@@ -11,7 +11,7 @@ assetDepth: 2
 
 # Privacy Policy
 
-Last updated: January 2, 2027
+Last updated: January 1, 2027
 
 ## Overview
 
@@ -52,6 +52,7 @@ The App stores only the following information on your device.
 - The practice progress and practice records contain no information that identifies the user, such as a name
 - The times you practiced are used only to decide the status of each kanji and to show when you last practiced it
 - Deleting the App deletes this information from your device. Your purchase stays in your store account, so you can restore it after reinstalling the App. On iOS, if you use iCloud, the practice records stay in iCloud and come back after you reinstall the App (2.3)
+- You can erase the practice records and practice progress at any time with "Erase all records" on the App's "Practice record" screen (from version 1.7.0 of the App). Purchased item IDs, the question order you chose and the device number are not erased. On iOS, if you use iCloud, the records in iCloud are erased too (2.3)
 
 ### 2.2 Device Backups
 
@@ -66,6 +67,7 @@ From version 1.6.0 of the App, on iPhone and iPad, the practice records (2.1) ar
 - So that practice on an iPhone and on an iPad does not overwrite each other, the records are kept for each device separately and added together when shown. The App uses the device number it made (2.1) for this
 - If you are not signed in to iCloud or have turned iCloud off, the records are stored only on your device, as before
 - The practice records in iCloud stay after you delete the App, so that they can come back when you reinstall it
+- "Erase all records" (2.1) also erases the practice records in iCloud, and the records and progress on the other iPhones and iPads signed in with the same Apple Account the next time they sync, if they use version 1.7.0 or later of the App. So that old records on another device do not come back, only the time of erasing is stored in iCloud
 - Purchased item IDs, practice progress and the question order you chose are not stored in iCloud
 
 This sync is not used on Android. The practice records come back with device backups (2.2).
@@ -137,6 +139,7 @@ The [feedback form](https://forms.gle/tsHSGiQKBRY1DkRo6) for bug reports and req
 
 | Version | Date | Changes |
 |---------|------|---------|
+| 1.9 | 2027-01-01 | Section 2: Added that you can erase the practice records and practice progress in the App (from version 1.7.0 of the App), and that on iOS the time of erasing is stored in your own iCloud |
 | 1.8 | 2027-01-02 | Section 2: Added that on iOS the practice records are stored in your own iCloud and synced between devices (2.3, from version 1.6.0 of the App), and the device number used for this. Replaced the planned feature (2.3) with a description of the actual feature. Section 3: Added that syncing through iCloud is done by the operating system |
 | 1.7 | 2026-12-18 | Section 2: Added to the practice records when each kanji was last practiced and the recent results in "Trace" (from version 1.4.0 of the App). Changed practice progress to one for each set, and added that the chosen question order is stored. Removed "The App does not record when you practiced" and described what the times are used for |
 | 1.6 | 2026-12-03 | Section 8: Added the feedback form (Google Forms) for bug reports and requests, and how messages sent with it are handled |

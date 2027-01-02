@@ -56,6 +56,8 @@ Open "Practice record" from the button at the top right of the menu. The kanji i
 
 Tap a kanji to see its status, your recent traces (✓ and ✗), how many times you practiced it, when you last practiced it, and which strokes you often get wrong.
 
+To erase your record, tap "⋯" at the top right of the "Practice record" screen and choose "Erase all records". The records and progress of every set are erased, and this cannot be undone. On an iPhone or iPad that uses iCloud, the records in iCloud, and the records and progress on your other iPhones and iPads with the same Apple Account, are erased too (the app on those devices must be version 1.7.0 or later, and it may take a little while). Sets you have bought stay unlocked.
+
 ---
 
 ## Pricing
@@ -79,7 +81,7 @@ The app is free to download.
 1. On the menu, tap a locked set
 2. Tap "Buy the Elementary Set" or "Buy the Jōyō Kanji Set" and confirm the purchase on the store's screen
 
-In the practice record, tapping a kanji in a locked set also opens the purchase screen.
+Tapping a kanji in a locked set in the practice record, or an item in "Settings" (the gear button at the top right of the menu), also opens the purchase screen. "Settings" also shows which items you have bought.
 
 ### Restore purchases (new device or reinstall)
 
@@ -87,8 +89,8 @@ Your purchase is recorded in your store account. If you are signed in with the s
 
 If they do not unlock, restore your purchase as follows.
 
-1. On the menu, tap a locked set
-2. Tap "Restore purchases"
+1. Open "Settings" from the gear button at the top right of the menu
+2. Tap "Restore purchases". The result appears at the bottom of the screen
 
 Purchases cannot be transferred between iPhone/iPad and Android, because the App Store and Google Play keep separate purchase records.
 
@@ -109,7 +111,7 @@ A. Yes. The stroke order data is built into the app. You only need an internet c
 A. No. The app does not save your name or any other personal data, or the lines you draw. It only saves your purchases, your practice progress (which kanji have already appeared), your practice record (how many times you practiced each kanji, which strokes you got wrong and how, and when you last practiced it) and the question order you chose on your device. On iPhone and iPad, your practice record is also saved in your own iCloud. None of this is sent to the developer, and the developer cannot see it. See the [Privacy Policy](../privacy-policy/en/) for details.
 
 **Q. I bought a set, but it is still locked.**  
-A. Check that you are signed in to the store with the account you used to buy it, then tap "Restore purchases". If the sets still do not unlock, restart your device and tap "Restore purchases" again. If they still do not unlock, please contact us at the address below.
+A. Check that you are signed in to the store with the account you used to buy it, then tap "Restore purchases" in "Settings" (the gear button at the top right of the menu). If the sets still do not unlock, restart your device and tap "Restore purchases" again. If they still do not unlock, please contact us at the address below.
 
 **Q. I would like a refund.**  
 A. Purchases are processed by the store, so please request a refund from the store.
@@ -120,7 +122,7 @@ A. Purchases are processed by the store, so please request a refund from the sto
 
 ## Contact
 
-For **bug reports and requests**, please use the [feedback form](https://forms.gle/tsHSGiQKBRY1DkRo6), in English or Japanese. It helps if you tell us your device (iPhone, Android, etc.) and the app version (shown in "About this app", the ⓘ button at the top right of the menu). We do not reply to messages sent with the form.
+For **bug reports and requests**, please use the [feedback form](https://forms.gle/tsHSGiQKBRY1DkRo6), in English or Japanese. It helps if you tell us your device (iPhone, Android, etc.) and the app version (shown in "About this app" in "Settings"). We do not reply to messages sent with the form.
 
 For **questions that need a reply**, or if you cannot open the form, please email us at:
 
@@ -130,7 +132,7 @@ support (at) netplan.co.jp
 
 Replace (at) with @. We can reply in English or Japanese.
 
-If you like the app, we would be glad if you wrote a review on the store, from "Write a review" in "About this app" (the ⓘ button at the top right of the menu).
+If you like the app, we would be glad if you wrote a review on the store, from "Write a review" in "Settings".
 
 ---
 
